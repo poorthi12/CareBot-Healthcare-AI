@@ -1,0 +1,59 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Dataset protection
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Model artifacts
+models/**
+!models/**/
+!models/**/.gitkeep
+
+# Evaluation outputs
+evaluation/predictions/*
+!evaluation/predictions/.gitkeep
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+
+# Logs and databases
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
